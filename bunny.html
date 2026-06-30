@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jumping Animals</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(160deg, #e8f5e9 0%, #fff8e1 100%);
+      color: #2e4a2f;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .animals-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .animal-card {
+      padding: 1.5rem;
+      background: white;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 32px rgba(46, 74, 47, 0.12);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .animal-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(46, 74, 47, 0.18);
+    }
+
+    .animal-card h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #3d5a3e;
+    }
+
+    .animal-card img {
+      display: block;
+      max-width: min(100%, 300px);
+      height: auto;
+      border-radius: 0.75rem;
+    }
+
+    .animal-card .emoji {
+      font-size: 8rem;
+      line-height: 1;
+      display: block;
+      padding: 2rem;
+    }
+
+    p {
+      font-size: 1.125rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <h1>Jumping Animals</h1>
+  <div class="animals-grid">
+    <div class="animal-card">
+      <h2>Bunny</h2>
+      <img src="assets/jumping-bunny.gif" alt="A bunny hopping happily">
+    </div>
+    <div class="animal-card">
+      <h2>Horse</h2>
+      <img src="assets/galloping-horse.gif" alt="A horse galloping gracefully">
+    </div>
+  </div>
+  <p>Watch the animals go!</p>
+</body>
+</html>
